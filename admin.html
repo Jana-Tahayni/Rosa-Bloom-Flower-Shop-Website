@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rosa Bloom Admin Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="admin-info">
+    <h3>Rosa Bloom Store</h3>
+    <img src="Photos/icon.jpg" alt="Admin" class="admin-icon" />
+  </div>
+  <ul class="menu">
+    <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+    <li><a href="#"><i class="fas fa-box-open"></i> Products</a></li>
+    <li><a href="#"><i class="fas fa-users"></i> Customers</a></li>
+    <li><a href="#"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+  </ul>
+  <div class="admin-footer">
+    <p>Hello Admin</p>
+    <small>You are yet to complete certain tasks that are assigned to you.</small>
+    <button class="logout">Log Out</button>
+  </div>
+</div>
+
+
+  <div class="main-content">
+    <div class="dashboard-title">Admin Dashboard</div>
+
+    <div class="stats-cards">
+      <div class="card">👥<br><strong>Customers</strong><br>3</div>
+      <div class="card">📦<br><strong>Products</strong><br>17</div>
+      <div class="card">🛒<br><strong>Orders</strong><br>6</div>
+    </div>
+
+    <div class="charts-section">
+      <div class="chart-card">
+        <h3>📈 Monthly Sales Overview</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>📊 Profit Distribution by Product Type</h3>
+        <canvas id="pieChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const barChart = new Chart(document.getElementById('barChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Mar', 'Jun', 'Sep', 'Dec'],
+    datasets: [{
+      label: 'Sales ($)',
+      data: [800, 300, 200, 500], // from database 
+      backgroundColor: ['#f78da7', '#a3e4a2', '#f7dc6f', '#9b59b6']
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { display: false }
+    }
+  }
+});
+
+// Pie Chart
+const pieChart = new Chart(document.getElementById('pieChart'), {
+  type: 'pie',
+  data: {
+    labels: ['Flower', 'Decoration', 'Vase', 'Occasion'],
+    datasets: [{
+      data: [30, 25, 25, 20], // from databasse
+      backgroundColor: ['#f78da7', '#f4c542', '#a3e4a2', '#9b59b6']
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { position: 'bottom' }
+    }
+  }
+});
+
+  </script>
+</body>
+</html>

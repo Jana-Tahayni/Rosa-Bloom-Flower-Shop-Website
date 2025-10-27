@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Your Favourites From Rosa Bloom</title>
+    <link rel="stylesheet" href="favourite.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="favorites-container">
+        <h1>Favorite Products</h1>
+        <div class="product-grid" id="productGrid">
+            <!-- Example Product -->
+            <div class="product-card" data-id="1">
+                <img src="Photos/anniv5.jpg" alt="">
+                <div class="product-info">
+                    <h4>Pink Bouquet Special Box</h4>
+                    <p>$39.00</p>
+                </div>
+                <!-- Inside product-card -->
+                <div class="actions">
+                    <button class="heart-btn"><i class="fa-solid fa-heart"></i></button>
+                    <button class="eye-btn"><i class="fa-solid fa-eye"></i></button>
+                    <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+            </div>
+
+            <!-- Add more products dynamically or manually -->
+
+        </div>
+    </div>
+
+   <!-- Image popup -->
+<div id="image-popup" class="image-popup" style="display: none;">
+  <div class="popup-content">
+    <img src="" alt="Product Preview" id="popup-img">
+    <span class="close-popup">&times;</span>
+  </div>
+</div>
+
+
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <script src="favourite.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Rosa Bloom Vases</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="style1.css" rel="stylesheet">
+  <link href="vase.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Rosa Bloom</a>
+
+      <!-- Toggle button for small screens -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Offcanvas menu -->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Rosa Bloom</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body d-flex align-items-center">
+          <!-- Navigation links -->
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2 active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="index.html#services">Our Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="flower.html" target="_blank">Shop by Flower</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link mx-lg-2 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Shop by Occasion
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="occasion.html#wedding" target="_blank">Wedding</a></li>
+                <li><a class="dropdown-item" href="occasion.html#mothersday">Mother Day</a></li>
+                <li><a class="dropdown-item" href="occasion.html#birthday">Birthday</a></li>
+                <li><a class="dropdown-item" href="occasion.html#getwellsoon">Get Well Soon</a></li>
+                <li><a class="dropdown-item" href="occasion.html#graduation">Graduation</a></li>
+                <li><a class="dropdown-item" href="occasion.html#anniversary">Anniversary</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="decoration.html" target="_blank">Decoration</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="vase.html">Vases</a>
+            </li>
+          </ul>
+
+          <!-- Sign-in icon pushed to far right -->
+          <div class="d-flex ms-auto align-items-center gap-3">
+
+            <a href="#" class="text-dark heart-hover-gradient"><i class="bi bi-bag-heart fs-5"></i>
+              <a href="#" class="text-dark heart-hover-gradient"><i class="bi bi-heart fs-5"></i></a>
+              <a href="sign.html" class="text-dark heart-hover-gradient"><i class="bi bi-person-circle fs-5"></i></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+  <!-- Vase Poster Section -->
+  <section>
+    <div class="container">
+      <!-- Slide 1: Elegant Table Design with Slanted Photo -->
+      <div class="carousel-item active">
+        <div class="row g-0 shadow-lg rounded-5 overflow-hidden slide-rounded">
+
+          <!-- Left Side: Text -->
+          <div class="col-md-5 d-flex flex-column justify-content-center p-5 bg-white position-relative z-2">
+            <div class="text-start">
+              <h2 class="mb-3 text-pink">New Vases Collection!</h2>
+              <p class="mb-4">
+                Whatever the place, the style, or the art you want the vase to spread its magic at, you’ll find the
+                perfect choice.
+              </p>
+              <a href="#" class="btn btn-pink">Explore</a>
+            </div>
+          </div>
+
+          <!-- Right Side: Slanted Video -->
+          <div class="col-md-7 p-0 position-relative overflow-hidden video-wrapper">
+            <video class="w-100 h-100" autoplay muted loop playsinline>
+              <source src="Photos/vasevideo.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-title" data-aos="fade-up">
+    <span>Vases Collection</span>
+  </div>
+  <section data-aos="fade-up">
+    <div class="container my-5">
+      <div class="row g-4" id="card-grid">
+
+        <!-- Card 1 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase7.jpg" class="card-img-top" alt="Bag Shape Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Bag Shape Vase</h5>
+                <p class="card-text small text-muted mb-2">A modern vase styled like a luxury handbag, perfect for
+                  fashion-forward interiors.</p>
+                <p class="price text-pink mb-0">Price: <strong>$42</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase12.jpg" class="card-img-top" alt="Glass Book Shape Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Glass Book Vase</h5>
+                <p class="card-text small text-muted mb-2">Elegant and unique, shaped like a book—ideal for minimal or
+                  bookshelf decor.</p>
+                <p class="price text-pink mb-0">Price: <strong>$55</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase13.jpg" class="card-img-top" alt="Ceramic Circle Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Ceramic Circle Vase</h5>
+                <p class="card-text small text-muted mb-2">Artistic and sleek ceramic vase with a modern circular
+                  opening.</p>
+                <p class="price text-pink mb-0">Price: <strong>$37</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase14.jpg" class="card-img-top" alt="Wide Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Wide Vase</h5>
+                <p class="card-text small text-muted mb-2">A large and wide vase, perfect for big bouquets or standalone
+                  decor.</p>
+                <p class="price text-pink mb-0">Price: <strong>$48</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase11.jpg" class="card-img-top" alt="Heart Shape Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Heart Shape Vase</h5>
+                <p class="card-text small text-muted mb-2">Romantic ceramic heart vase, great for anniversaries or
+                  love-themed spaces.</p>
+                <p class="price text-pink mb-0">Price: <strong>$39</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase2.jpg" class="card-img-top" alt="Classic Glass Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Classic Glass Vase</h5>
+                <p class="card-text small text-muted mb-2">Timeless and elegant, a must-have glass vase for any floral
+                  setup.</p>
+                <p class="price text-pink mb-0">Price: <strong>$33</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase15.jpg" class="card-img-top" alt="Glass Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Glass Vase</h5>
+                <p class="card-text small text-muted mb-2">Simple yet graceful, this glass vase adds a touch of elegance
+                  to your home.</p>
+                <p class="price text-pink mb-0">Price: <strong>$90</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase3.jpg" class="card-img-top" alt="Tall Ceramic Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Tall Ceramic Vase</h5>
+                <p class="card-text small text-muted mb-2">Its tall structure adds height and sophistication to your
+                  floral arrangements.</p>
+                <p class="price text-pink mb-0">Price: <strong>$115</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase5.jpg" class="card-img-top" alt="Bouquet Shape Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Bouquet Shape Vase</h5>
+                <p class="card-text small text-muted mb-2">A sculptural design that beautifully holds mixed bouquets and
+                  floral sprays.</p>
+                <p class="price text-pink mb-0">Price: <strong>$135</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="col-md-4 card-item">
+          <div class="col option-card-wrapper">
+            <div class="card option-card shadow-sm fixed-card-height">
+              <div class="card-img-top-container">
+                <img src="Photos/vase6.jpg" class="card-img-top" alt="Fiyonga Shape Vase">
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title mb-1">Fiyonga Shape Vase</h5>
+                <p class="card-text small text-muted mb-2">An artistic twist with a flowing silhouette—great for modern
+                  floral designs.</p>
+                <p class="price text-pink mb-0">Price: <strong>$130</strong></p>
+              </div>
+            </div>
+            <div class="card-actions d-flex justify-content-between mt-2 px-1">
+              <button class="btn btn-sm btn-pink w-75">Add to Bag</button>
+              <button class="heart-btn ms-2"><i class="fa fa-heart"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Pagination -->
+      <div class="d-flex justify-content-center mt-4">
+        <nav>
+          <ul class="pagination" id="pagination"></ul>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-light text-dark pt-5 pb-4" id="footer" data-aos="fade-up">
+    <div class="container text-center text-md-start">
+      <div class="row">
+
+        <!-- Company Info -->
+        <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold gradient-text">Rosa Bloom</h6>
+          <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #f56eb3; height: 2px" />
+          <p>
+            Beautiful flowers make beautiful memories. We craft elegant bouquets for all occasions.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-3 col-lg-3 col-xl-2 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold">Quick Links</h6>
+          <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #f56eb3; height: 2px" />
+          <p><a href="index.html" class="text-dark text-decoration-none">Home</a></p>
+          <p><a href="flower.html" class="text-dark text-decoration-none">Flowers</a></p>
+          <p><a href="decoration.html" class="text-dark text-decoration-none">Decorations</a></p>
+          <p><a href="vase.html" class="text-dark text-decoration-none">Vases</a></p>
+          <p><a href="occasion.html" class="text-dark text-decoration-none">Occasions</a></p>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mb-md-0 mb-4">
+          <h6 class="text-uppercase fw-bold">Contact</h6>
+          <hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 60px; background-color: #f56eb3; height: 2px" />
+          <p><i class="bi bi-geo-alt-fill me-2"></i>Nablus, Palestine</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>info@rosabloom.com</p>
+          <p><i class="bi bi-phone-fill me-2"></i>+970 59 000 0000</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="text-center p-3 mt-4" style="background-color: rgba(0, 0, 0, 0.05)">
+      © 2025 Rosa Bloom. All rights reserved.
+    </div>
+  </footer>
+  <!-- End of footer-->
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+    crossorigin="anonymous"></script>
+  <script src="vase.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // animation duration (ms)
+      once: true      // animate only once
+    });
+  </script>
+
+
+</body>
+
+</html>

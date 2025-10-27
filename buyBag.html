@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart Page</title>
+  <link rel="stylesheet" href="buyBag.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- Cart Section -->
+  <div class="cart-section">
+    <h2>List Product In Cart</h2>
+    <hr class="underline">
+
+    <div class="cart-item">
+      <img src="Photos/anniv7.jpg" alt="">
+      <div class="item-details">
+        <h4>Special Box Pink Bouquet</h4>
+        <p>$46.00</p>
+      </div>
+      <div class="quantity">
+        <button class="minus-btn">–</button>
+        <span class="qty">1</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="eye-btn"><i class="fas fa-eye"></i></button>
+      <button class="delete-btn"><i class="fas fa-trash"></i></button>
+    </div>
+  </div>
+
+<!-- Checkout Section -->
+<div class="checkout-section">
+  <h2>CHECKOUT</h2>
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" value="Jana Tahayni" disabled>
+
+    <label for="phone">Phone Number</label>
+    <input type="text" id="phone" value="0599123456" disabled>
+
+    <label for="address">Address</label>
+    <input type="text" id="address" value="Ramallah Street 5" disabled>
+
+    <label for="city">City</label>
+    <select id="city" disabled>
+      <option>Ramallah</option>
+    </select>
+
+    <label for="notes">Notes</label>
+    <textarea id="notes" placeholder="Write any edited information for delivering here"></textarea>
+
+    <div class="summary">
+      <span>Total Quantity: <span id="total-qty">1</span></span>
+      <span>Total Price: $<span id="total-price">70.00</span></span>
+    </div>
+
+    <button type="button" class="checkout-btn">BUY</button>
+  </form>
+</div>
+
+<!-- Image popup -->
+<div id="image-popup" class="image-popup" style="display: none;">
+  <div class="popup-content">
+    <img src="" alt="Product Preview" id="popup-img">
+    <span class="close-popup">&times;</span>
+  </div>
+</div>
+
+<script src="buyBag.js"></script>
+</body>
+</html>
